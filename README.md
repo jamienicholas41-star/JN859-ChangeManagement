@@ -13,3 +13,4 @@ mouse race car navigation.
 | Date | Change Made | Author |
 |------|-------------|--------|
 | 16/03/2026 | Initial repository created | Jamie Nicholas |
+| 16/03/2026 | Added v1.0.1 feature update branch | Jamie Nicholas |
